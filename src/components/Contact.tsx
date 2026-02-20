@@ -27,7 +27,7 @@ const Contact = () => {
               Kontakta Oss
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto">
-              Redo att förbättra din fastighets ventilation? Kontakta oss för en kostnadsfri konsultation.
+              Ditt behov, mitt ansvar. Hör av dig så pratar vi om hur vi kan hitta rätt ventilationslösning för din fastighet.
             </p>
           </div>
 
@@ -37,19 +37,23 @@ const Contact = () => {
               <div className="mb-6">
                 <img
                   src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face"
-                  alt="Företagsägare"
+                  alt="Kontaktperson VentSolution"
                   className="w-48 h-48 rounded-full object-cover mx-auto md:mx-0 shadow-lg"
                 />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">
-                Johan Andersson
+                Conny Steen
               </h3>
-              <p className="text-primary font-medium mb-4">Ägare & Huvudtekniker</p>
+              <p className="text-primary font-medium mb-4">VentSolution</p>
               <p className="text-muted-foreground leading-relaxed">
-                Med över 15 års erfarenhet av ventilationssystem är jag dedikerad till att 
-                leverera de bästa lösningarna för din fastighet. Låt oss diskutera hur vi kan 
-                hjälpa till att förbättra din inomhusluftkvalitet.
+                Ditt behov är mitt ansvar – oavsett om det gäller helhetsansvar för ventilationssystem,
+                service- och jouravtal, montage eller projektledning enligt AB04 & ABT06. Ring eller mejla
+                så tar vi det vidare från dina förutsättningar.
               </p>
+              <div className="mt-4 space-y-1 text-muted-foreground">
+                <p><span className="font-medium text-foreground">Telefon:</span> 079-317 02 00</p>
+                <p><span className="font-medium text-foreground">E-post:</span> conny@ventsolution.se</p>
+              </div>
             </div>
 
             {/* Contact Form */}
