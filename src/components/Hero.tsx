@@ -137,6 +137,20 @@ const Hero = () => {
               Helhetslösningar inom ventilation - från projektering och montage till service- och jouravtal.
             </p>
 
+            {/* Menu Buttons */}
+            <div className="animate-fade-up-delay-3 grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+              {menuItems.map((item) => (
+                <button
+                  key={item.id}
+                  onClick={() => handleMenuClick(item.id)}
+                  className="flex flex-col items-center gap-2 p-4 rounded-2xl bg-white/5 border border-white/10 text-white/80 hover:bg-white/10 hover:text-white hover:border-white/20 transition-all duration-300"
+                >
+                  <item.icon className="w-6 h-6" />
+                  <span className="text-sm font-medium">{item.label}</span>
+                </button>
+              ))}
+            </div>
+            
             {/* Contact Info */}
             <div className="animate-fade-up-delay-3 flex flex-col justify-center items-center text-white/80">
               <p className="font-medium text-white mb-3">Conny Steen</p>
